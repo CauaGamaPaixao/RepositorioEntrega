@@ -1,1 +1,2 @@
-# RepositorioEntrega
+SOBRE MIM
+Olá, me chamo Cauã Gama Paixão, tenho 18 anos de idade, tenho um conhecimento bem básico sobre lógica de programação e de hardware principalmente (amo montar e desmontar meu computador, não gosto de levar na assistência), estudo atualmente na SPTECH, depois de uma longa jornada de duas tentativas do processo seletivo, mas deu tudo certo e atualmente estou me dedicando 100% a instituição, tentando sempre extrair o máximo das aulas, e conseguir me formar e mostrar para minha família todo meu progresso durante a jornada.
